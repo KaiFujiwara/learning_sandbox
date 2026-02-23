@@ -1,0 +1,94 @@
+{
+  "version": "1.0.0",
+  "createdAt": "2026-02-23",
+  "lastUpdated": "2026-02-23",
+
+  "learner": {
+    "role": "backend-engineer",
+    "experienceLevel": "mid",
+    "primaryLanguage": "Node.js / TypeScript",
+    "interests": [
+      "high-traffic-systems",
+      "caching-design",
+      "availability",
+      "system-stability",
+      "clean-architecture",
+      "ddd"
+    ]
+  },
+
+  "currentLevel": 2,
+  "levelDescription": {
+    "1": "入門 - 概念を理解し始めている",
+    "2": "基礎 - 基本的な実装ができる、なぜを問い始める段階",
+    "3": "実践 - 設計判断ができる、トレードオフを議論できる",
+    "4": "応用 - 制約下での設計、パフォーマンス要件を満たせる",
+    "5": "発展 - システム全体を設計し、他者をリードできる"
+  },
+
+  "personality": {
+    "curiosity": 7,
+    "persistence": 5,
+    "abstractThinking": 5,
+    "selfDirection": 5,
+    "confidenceLevel": 5,
+    "notes": "初期値。セッションを通じて調整していく。興味関心の幅広さから curiosity を高めに初期設定。"
+  },
+
+  "topicProgress": {
+    "clean-architecture": {
+      "level": 2,
+      "status": "learning",
+      "notes": "学習中。基本概念は理解している想定"
+    },
+    "ddd": {
+      "level": 1,
+      "status": "learning",
+      "notes": "学習中。エンティティ・値オブジェクトの基礎から"
+    },
+    "caching": {
+      "level": 1,
+      "status": "not-started",
+      "notes": "基礎知識はあるが体系的な学習はこれから"
+    },
+    "high-traffic": {
+      "level": 1,
+      "status": "not-started",
+      "notes": "興味は高い。実践経験を積む段階"
+    },
+    "system-design": {
+      "level": 2,
+      "status": "learning",
+      "notes": "AWS での設計・構築経験あり"
+    },
+    "testing": {
+      "level": 2,
+      "status": "learning",
+      "notes": ""
+    },
+    "observability": {
+      "level": 1,
+      "status": "not-started",
+      "notes": ""
+    }
+  },
+
+  "strengths": [
+    "Node.js / TypeScript の実装力",
+    "AWS インフラの基礎知識",
+    "新しい技術への高い学習意欲"
+  ],
+
+  "weaknesses": [],
+
+  "recentTopics": [],
+
+  "sessions": [],
+
+  "preferredMentoringStyle": {
+    "pacing": "moderate",
+    "feedbackStyle": "balanced",
+    "codeExamplePreference": "minimal-then-expand",
+    "notes": "初期設定。セッションを通じて最適化する。"
+  }
+}
